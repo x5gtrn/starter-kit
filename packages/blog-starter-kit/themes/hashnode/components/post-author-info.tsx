@@ -52,7 +52,7 @@ function PostAuthorInfo(props: any) {
           {author.bio?.html && (
             <div className="hidden pr-2 md:block">
               <div
-                className="prose text-slate-600 dark:prose-dark dark:text-slate-300"
+                className="prose whitespace-pre-line text-slate-600 dark:prose-dark dark:text-slate-300"
                 dangerouslySetInnerHTML={{ __html: author.bio?.html }}
               />
             </div>
@@ -61,7 +61,7 @@ function PostAuthorInfo(props: any) {
       </div>
       {author.bio?.html && (
         <div className="mb-4 block md:hidden">
-          <div className="prose text-slate-600 dark:prose-dark " dangerouslySetInnerHTML={{ __html: author.bio?.html }} />
+          <div className="prose whitespace-pre-line text-slate-600 dark:prose-dark " dangerouslySetInnerHTML={{ __html: author.bio?.html }} />
         </div>
       )}
     </div>

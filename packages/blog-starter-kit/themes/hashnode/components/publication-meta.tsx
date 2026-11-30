@@ -21,7 +21,7 @@ const PublicationMeta = (
         <div className="flex w-full flex-col items-center">
           {aboutHTML ? (
             <div
-              className={twJoin('prose text-center dark:prose-dark', isTeam ? 'max-w-full lg:prose-xl' : '')}
+              className={twJoin('prose whitespace-pre-line text-center dark:prose-dark', isTeam ? 'max-w-full lg:prose-xl' : '')}
               // eslint-disable-next-line react/no-danger
               dangerouslySetInnerHTML={{ __html: aboutHTML }}
             />
