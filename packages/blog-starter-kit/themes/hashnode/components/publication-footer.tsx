@@ -31,7 +31,7 @@ function PublicationFooter(props: any) {
       <div className="blog-footer-credits flex flex-col items-center justify-center">
         <div className="mb-12 flex flex-col flex-wrap items-center">
           <p className="mb-2 text-slate-600 dark:text-slate-300">
-            &copy;{new Date().getFullYear()} {title || `${authorName}'s Blog`}
+            &copy;{new Date().getFullYear()} Daisuke Masuda
           </p>
           <div className="flex flex-row items-center text-slate-600 dark:text-slate-300">
             <a href="https://hashnode.com/privacy?source=blog-footer" className="mx-2 underline">
